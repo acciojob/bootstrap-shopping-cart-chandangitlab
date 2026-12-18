@@ -1,16 +1,148 @@
 <!DOCTYPE html>
-
-<html>
-
+<html lang="en">
 <head>
-	<link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping Cart</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
-	<!-- the entire body must be written by student -->
-    <script type="text/javascript" src="./script.js">
-</script>
+  <main class="page">
+    <section class="shopping-cart dark">
+      <div class="container">
+        <div class="block-heading text-center">
+          <h2>Shopping cart</h2>
+          <p>The customer is very important, the customer will be followed by the customer. Now, as an urn, I have no right to be in possession of property.</p>
+        </div>
 
+        <div class="content">
+          <div class="row">
+            <div class="col-md-12 col-lg-8">
+              <div class="items">
+                <div class="product">
+                  <div class="row">
+                    <div class="col-md-3">
+                      <img class="img-fluid mx-auto d-block image" src="https://via.placeholder.com/150" alt="Product 1">
+                    </div>
+                    <div class="col-md-8">
+                      <div class="info">
+                        <div class="row">
+                          <div class="col-md-5 product-name">
+                            <div class="product-name">
+                              <a href="#">I am very sorry</a>
+                              <div class="product-info">
+                                <div>Display: <span class="value">5 inches</span></div>
+                                <div>RAM: <span class="value">4GB</span></div>
+                                <div>Memory: <span class="value">32GB</span></div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="col-md-4 quantity">
+                            <label for="quantity1">Quantity:</label>
+                            <input id="quantity1" type="number" value="0" class="form-control quantity-input">
+                          </div>
+                          <div class="col-md-3 price">
+                            <span>$120</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="product">
+                  <div class="row">
+                    <div class="col-md-3">
+                      <img class="img-fluid mx-auto d-block image" src="https://via.placeholder.com/150" alt="Product 2">
+                    </div>
+                    <div class="col-md-8">
+                      <div class="info">
+                        <div class="row">
+                          <div class="col-md-5 product-name">
+                            <div class="product-name">
+                              <a href="#">I am very sorry</a>
+                              <div class="product-info">
+                                <div>Display: <span class="value">5 inches</span></div>
+                                <div>RAM: <span class="value">4GB</span></div>
+                                <div>Memory: <span class="value">32GB</span></div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="col-md-4 quantity">
+                            <label for="quantity2">Quantity:</label>
+                            <input id="quantity2" type="number" value="1" class="form-control quantity-input">
+                          </div>
+                          <div class="col-md-3 price">
+                            <span>$120</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="product">
+                  <div class="row">
+                    <div class="col-md-3">
+                      <img class="img-fluid mx-auto d-block image" src="https://via.placeholder.com/150" alt="Product 3">
+                    </div>
+                    <div class="col-md-8">
+                      <div class="info">
+                        <div class="row">
+                          <div class="col-md-5 product-name">
+                            <div class="product-name">
+                              <a href="#">I am very sorry</a>
+                              <div class="product-info">
+                                <div>Display: <span class="value">5 inches</span></div>
+                                <div>RAM: <span class="value">4GB</span></div>
+                                <div>Memory: <span class="value">32GB</span></div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="col-md-4 quantity">
+                            <label for="quantity3">Quantity:</label>
+                            <input id="quantity3" type="number" value="1" class="form-control quantity-input">
+                          </div>
+                          <div class="col-md-3 price">
+                            <span>$120</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-12 col-lg-4">
+              <div class="summary">
+                <h3>Summary</h3>
+                <div class="summary-item">
+                  <span class="text">Subtotal</span>
+                  <span class="price">$360</span>
+                </div>
+                <div class="summary-item">
+                  <span class="text">Discount</span>
+                  <span class="price">$0</span>
+                </div>
+                <div class="summary-item">
+                  <span class="text">Shipping</span>
+                  <span class="price">$0</span>
+                </div>
+                <div class="summary-item">
+                  <span class="text">Total</span>
+                  <span class="price">$360</span>
+                </div>
+                <button type="button" class="btn btn-primary btn-lg w-100 mt-3">checkout</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script type="text/javascript" src="./script.js"></script>
 </body>
-
 </html>
