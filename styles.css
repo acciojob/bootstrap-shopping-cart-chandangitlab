@@ -39,7 +39,7 @@ body {
 }
 
 .product .info {
-  padding-top: 0;
+  padding-top: 25px;
   text-align: center;
 }
 
@@ -47,13 +47,19 @@ body {
   font-weight: 600;
 }
 
-.product .info .product-name .product-info {
-  font-size: 14px;
-  margin-top: 15px;
+.product .info .product-name a {
+  color: #3b99e0;
+  text-decoration: none;
 }
 
-.product .info .product-name .product-info .value {
+.product .info .product-info {
+  font-size: 14px;
+  margin-top: 15px;
   font-weight: 400;
+}
+
+.product .info .product-info .value {
+  font-weight: 600;
 }
 
 .product .info .quantity .quantity-input {
@@ -88,13 +94,6 @@ body {
   border-bottom: 1px solid rgba(0, 0, 0, 0.1);
 }
 
-.summary .summary-item {
-  display: flex;
-  justify-content: space-between;
-  padding-top: 10px;
-  padding-bottom: 10px;
-}
-
 .summary .text {
   font-size: 1em;
   font-weight: 600;
@@ -102,32 +101,9 @@ body {
 
 .summary .price {
   font-size: 1em;
+  float: right;
 }
 
 .summary button {
   margin-top: 20px;
-  background-color: #3b99e0;
-  border: none;
-}
-
-@media (min-width: 768px) {
-  .product .info {
-    padding-top: 25px;
-    text-align: left;
-  }
-
-  .product .info .price {
-    font-weight: bold;
-    font-size: 22px;
-    top: 17px;
-  }
-
-  .product .info .quantity {
-    text-align: center;
-  }
-
-  .product .info .quantity .quantity-input {
-    padding: 4px 10px;
-    text-align: center;
-  }
 }
